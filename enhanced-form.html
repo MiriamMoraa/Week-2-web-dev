@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenyan Flavors - Recipe Platform Registration</title>
+</head>
+<body>
+    <header>
+        <h1>🍽️ Kenyan Flavors Recipe Platform</h1>
+        <p><strong>Discover authentic Kenyan recipes, share your culinary creations, and connect with food enthusiasts across Kenya</strong></p>
+        <hr>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Platform Features</h2>
+            
+            <article>
+                <h3>🥘 Recipe Collection</h3>
+                <p>Access thousands of authentic Kenyan recipes from ugali to nyama choma, with step-by-step instructions and cooking videos from professional chefs.</p>
+            </article>
+            
+            <article>
+                <h3>👨‍🍳 Chef Community</h3>
+                <p>Connect with professional chefs and passionate home cooks, share your family recipes, and learn traditional cooking techniques passed down through generations.</p>
+            </article>
+            
+            <article>
+                <h3>🛒 Ingredient Finder</h3>
+                <p>Locate fresh ingredients at local markets in Nairobi, Mombasa, Kisumu and other cities with real-time availability and current pricing information.</p>
+            </article>
+            
+            <article>
+                <h3>📱 Mobile Cooking Guide</h3>
+                <p>Cook with confidence using our mobile app featuring cooking timers, measurement converters, and offline recipe access for when you're in the kitchen.</p>
+            </article>
+            
+            <h3>Membership Benefits Include:</h3>
+            <ul>
+                <li>Premium recipe collection with traditional family recipes from all 47 counties</li>
+                <li>High-definition video tutorials from renowned Kenyan chefs and cooking experts</li>
+                <li>Detailed nutritional information and dietary customizations for health-conscious cooking</li>
+                <li>Weekly meal planning tools with automated shopping lists and budget tracking</li>
+                <li>Exclusive access to live cooking workshops and culinary events across Kenya</li>
+                <li>Direct messaging system to connect with recipe creators and professional chefs</li>
+                <li>Monthly featured ingredient spotlights with seasonal cooking suggestions</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>Subscription Plans & Pricing</h2>
+            <table border="1" cellpadding="10" cellspacing="0">
+                <caption><strong>Choose the perfect plan for your culinary journey</strong></caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Plan Type</th>
+                        <th scope="col">Monthly Price (KES)</th>
+                        <th scope="col">Recipe Access</th>
+                        <th scope="col">Video Content</th>
+                        <th scope="col">Support Level</th>
+                        <th scope="col">Special Features</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Basic Cook</strong></td>
+                        <td><strong>KES 500/month</strong></td>
+                        <td>500+ traditional recipes</td>
+                        <td>Basic cooking videos</td>
+                        <td>Email support</td>
+                        <td>Recipe ratings & reviews</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Chef Pro</strong></td>
+                        <td><strong>KES 1,200/month</strong></td>
+                        <td>2000+ premium recipes</td>
+                        <td>HD video tutorials</td>
+                        <td>Chat + phone support</td>
+                        <td>Meal planning tools</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Master Chef</strong></td>
+                        <td><strong>KES 2,500/month</strong></td>
+                        <td>All recipes + exclusives</td>
+                        <td>Live workshop access</td>
+                        <td>Personal chef advisor</td>
+                        <td>Custom recipe development</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Restaurant Owner</strong></td>
+                        <td><strong>KES 5,000/month</strong></td>
+                        <td>Commercial use license</td>
+                        <td>Business training content</td>
+                        <td>Business consultation</td>
+                        <td>Bulk recipe downloads</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="6"><em>All plans include mobile app access and basic customer support</em></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        
+        <section>
+            <h2>Featured Content</h2>
+            <figure>
+                <img src="https://via.placeholder.com/600x300/ff6b35/ffffff?text=Traditional+Kenyan+Feast" 
+                     alt="A colorful spread of traditional Kenyan dishes including ugali, sukuma wiki, nyama choma, and coastal pilau rice" 
+                     width="600" 
+                     height="300">
+                <figcaption>
+                    <strong>Traditional Kenyan Cuisine:</strong> Explore the rich diversity of Kenyan flavors from the highlands to the coast, featuring time-honored recipes and modern interpretations of classic dishes.
+                </figcaption>
+            </figure>
+            
+            <h3>Popular Recipe Categories</h3>
+            <dl>
+                <dt><strong>Staple Foods</strong></dt>
+                <dd>Ugali, rice dishes, chapati, and traditional bread recipes that form the foundation of Kenyan meals</dd>
+                
+                <dt><strong>Meat & Poultry</strong></dt>
+                <dd>Nyama choma, beef stew, chicken curry, and goat meat preparations popular across different communities</dd>
+                
+                <dt><strong>Vegetable Dishes</strong></dt>
+                <dd>Sukuma wiki, managu, terere, and other nutritious vegetable preparations rich in local flavors</dd>
+                
+                <dt><strong>Coastal Specialties</strong></dt>
+                <dd>Pilau, biryani, samosas, and Swahili-influenced dishes from Kenya's beautiful coastline</dd>
+                
+                <dt><strong>Traditional Drinks</strong></dt>
+                <dd>Chai masala, fresh fruit juices, and traditional fermented beverages</dd>
+            </dl>
+        </section>
+        
+        <hr>
+        
+        <section>
+            <h2>Join Our Culinary Community</h2>
+            <p><em>Chef ID: <strong>CHEF-KE-2025-001</strong> (Auto-generated upon registration)</em></p>
+            
+            <form id="registrationForm" action="/register" method="post" novalidate>
+                <!-- Personal Information Section -->
+                <fieldset>
+                    <legend><strong>Personal Information</strong></legend>
+                    
+                    <p>
+                        <label for="firstName"><strong>First Name *</strong></label><br>
+                        <input type="text" 
+                               id="firstName" 
+                               name="firstName" 
+                               placeholder="Enter your first name" 
+                               required 
+                               minlength="2" 
+                               maxlength="50"
+                               autocomplete="given-name"
+                               pattern="[A-Za-z\s]+"
+                               title="Please enter only letters and spaces"
+                               size="30">
+                    </p>
+                    
+                    <p>
+                        <label for="lastName"><strong>Last Name *</strong></label><br>
+                        <input type="text" 
+                               id="lastName" 
+                               name="lastName" 
+                               placeholder="Enter your last name" 
+                               required 
+                               minlength="2" 
+                               maxlength="50"
+                               autocomplete="family-name"
+                               pattern="[A-Za-z\s]+"
+                               title="Please enter only letters and spaces"
+                               size="30">
+                    </p>
+                    
+                    <p>
+                        <label for="email"><strong>Email Address *</strong></label><br>
+                        <input type="email" 
+                               id="email" 
+                               name="email" 
+                               placeholder="your.email@example.com" 
+                               required 
+                               autocomplete="email"
+                               size="40">
+                    </p>
+                    
+                    <p>
+                        <label for="phone"><strong>Phone Number</strong></label><br>
+                        <input type="tel" 
+                               id="phone" 
+                               name="phone" 
+                               placeholder="+254 700 123 456" 
+                               autocomplete="tel"
+                               pattern="[\+]?[0-9\s\-\(\)]+"
+                               title="Please enter a valid Kenyan phone number"
+                               size="20">
+                    </p>
+                    
+                    <p>
+                        <label for="birthdate"><strong>Date of Birth</strong></label><br>
+                        <input type="date" 
+                               id="birthdate" 
+                               name="birthdate" 
+                               min="1920-01-01" 
+                               max="2010-12-31"
+                               autocomplete="bday">
+                    </p>
+                    
+                    <p>
+                        <label for="website"><strong>Food Blog/Website</strong></label><br>
+                        <input type="url" 
+                               id="website" 
+                               name="website" 
+                               placeholder="https://your-food-blog.com" 
+                               autocomplete="url"
+                               size="40">
+                    </p>
+                </fieldset>
+                
+                <!-- Account Details Section -->
+                <fieldset>
+                    <legend><strong>Account Details</strong></legend>
+                    
+                    <p>
+                        <label for="username"><strong>Chef Username *</strong></label><br>
+                        <input type="text" 
+                               id="username" 
+                               name="username" 
+                               placeholder="Choose a unique chef name" 
+                               required 
+                               minlength="3" 
+                               maxlength="20"
+                               pattern="[a-zA-Z0-9_]+"
+                               title="Username can only contain letters, numbers, and underscores"
+                               autocomplete="username"
+                               size="25">
+                    </p>
+                    
+                    <p>
+                        <label for="password"><strong>Password *</strong></label><br>
+                        <input type="password" 
+                               id="password" 
+                               name="password" 
+                               placeholder="Create a strong password" 
+                               required 
+                               minlength="8"
+                               pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}"
+                               title="Password must be at least 8 characters with uppercase, lowercase, number, and special character"
+                               autocomplete="new-password"
+                               size="25">
+                    </p>
+                    
+                    <p>
+                        <label for="confirmPassword"><strong>Confirm Password *</strong></label><br>
+                        <input type="password" 
+                               id="confirmPassword" 
+                               name="confirmPassword" 
+                               placeholder="Confirm your password" 
+                               required
+                               autocomplete="new-password"
+                               size="25">
+                    </p>
+                    
+                    <p>
+                        <label for="chefId"><strong>Chef ID (Auto-generated)</strong></label><br>
+                        <input type="text" 
+                               id="chefId" 
+                               name="chefId" 
+                               value="CHEF-KE-2025-001" 
+                               readonly
+                               size="20">
+                        <br><em>This unique identifier will be assigned to your account automatically</em>
+                    </p>
+                </fieldset>
+                
+                <!-- Culinary Profile Section -->
+                <fieldset>
+                    <legend><strong>Culinary Profile & Preferences</strong></legend>
+                    
+                    <p>
+                        <label for="planType"><strong>Subscription Plan *</strong></label><br>
+                        <select id="planType" name="planType" required>
+                            <option value="">-- Select your preferred plan --</option>
+                            <option value="basic">Basic Cook - KES 500/month</option>
+                            <option value="pro">Chef Pro - KES 1,200/month</option>
+                            <option value="master">Master Chef - KES 2,500/month</option>
+                            <option value="restaurant">Restaurant Owner - KES 5,000/month</option>
+                        </select>
+                    </p>
+                    
+                    <p>
+                        <label for="location"><strong>Your Location in Kenya</strong></label><br>
+                        <select id="location" name="location">
+                            <option value="">-- Select your county/city --</option>
+                            <option value="nairobi">Nairobi County</option>
+                            <option value="mombasa">Mombasa County</option>
+                            <option value="kisumu">Kisumu County</option>
+                            <option value="nakuru">Nakuru County</option>
+                            <option value="eldoret">Uasin Gishu County (Eldoret)</option>
+                            <option value="thika">Kiambu County (Thika)</option>
+                            <option value="malindi">Kilifi County (Malindi)</option>
+                            <option value="nyeri">Nyeri County</option>
+                            <option value="meru">Meru County</option>
+                            <option value="other">Other County</option>
+                        </select>
+                    </p>
+                    
+                    <fieldset>
+                        <legend><strong>Favorite Cooking Styles (Select all that apply)</strong></legend>
+                        <p>
+                            <input type="checkbox" id="traditional" name="cookingStyle" value="traditional">
+                            <label for="traditional">Traditional Kenyan (Kikuyu, Luo, Luhya, etc.)</label>
+                        </p>
+                        <p>
+                            <input type="checkbox" id="swahili" name="cookingStyle" value="swahili">
+                            <label for="swahili">Coastal Swahili Cuisine</label>
+                        </p>
+                        <p>
+                            <input type="checkbox" id="fusion" name="cookingStyle" value="fusion">
+                            <label for="fusion">Modern Fusion & International</label>
+                        </p>
+                        <p>
+                            <input type="checkbox" id="vegetarian" name="cookingStyle" value="vegetarian">
+                            <label for="vegetarian">Vegetarian & Plant-Based</label>
+                        </p>
+                        <p>
+                            <input type="checkbox" id="pastry" name="cookingStyle" value="pastry">
+                            <label for="pastry">Baking & Pastry</label>
+                        </p>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend><strong>Cooking Experience Level *</strong></legend>
+                        <p>
+                            <input type="radio" id="beginner" name="experience" value="beginner" required>
+                            <label for="beginner">Beginner Cook (0-2 years experience)</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="intermediate" name="experience" value="intermediate" required>
+                            <label for="intermediate">Intermediate Cook (3-5 years experience)</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="expert" name="experience" value="expert" required>
+                            <label for="expert">Expert Home Cook (5+ years experience)</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="professional" name="experience" value="professional" required>
+                            <label for="professional">Professional Chef/Culinary Trained</label>
+                        </p>
+                    </fieldset>
+                    
+                    <p>
+                        <label for="referralCode"><strong>Chef Referral Code (Optional)</strong></label><br>
+                        <input type="text" 
+                               id="referralCode" 
+                               name="referralCode" 
+                               placeholder="Enter referral code from another chef"
+                               pattern="[A-Z0-9]{6,10}"
+                               title="Referral code should be 6-10 uppercase letters or numbers"
+                               size="15">
+                        <br><small>Get a 20% discount on your first month with a valid referral code</small>
+                    </p>
+                    
+                    <p>
+                        <label for="recipesPerMonth"><strong>Target Recipes to Try Monthly</strong></label><br>
+                        <input type="number" 
+                               id="recipesPerMonth" 
+                               name="recipesPerMonth" 
+                               placeholder="Number of new recipes" 
+                               min="1" 
+                               max="100"
+                               step="1">
+                        <br><small>How many new recipes would you like to try each month?</small>
+                    </p>
+                    
+                    <p>
+                        <label for="specialDish"><strong>Your Signature Dish or Favorite Recipe</strong></label><br>
+                        <textarea id="specialDish" 
+                                  name="specialDish" 
+                                  rows="5" 
+                                  cols="50"
+                                  placeholder="Tell us about your favorite dish to cook, a family recipe you treasure, or a dish you'd love to master..."
+                                  maxlength="500"></textarea>
+                        <br><small>Share what makes you passionate about cooking (maximum 500 characters)</small>
+                    </p>
+                    
+                    <p>
+                        <label for="budget"><strong>Monthly Food Budget (KES)</strong></label><br>
+                        <input type="range" 
+                               id="budget" 
+                               name="budget" 
+                               min="1000" 
+                               max="50000" 
+                               value="5000" 
+                               step="500"
+                               list="budgetMarkers">
+                        <datalist id="budgetMarkers">
+                            <option value="1000" label="1K">
+                            <option value="5000" label="5K">
+                            <option value="10000" label="10K">
+                            <option value="25000" label="25K">
+                            <option value="50000" label="50K">
+                        </datalist>
+                        <br><output for="budget" id="budgetValue">KES 5,000</output>
+                        <br><small>This helps us recommend recipes within your budget range</small>
+                    </p>
+                </fieldset>
+                
+                <!-- Dietary Preferences -->
+                <fieldset>
+                    <legend><strong>Dietary Preferences & Restrictions</strong></legend>
+                    
+                    <p>
+                        <label for="dietaryRestrictions"><strong>Dietary Requirements</strong></label><br>
+                        <select id="dietaryRestrictions" name="dietaryRestrictions" multiple size="5">
+                            <option value="none">No dietary restrictions</option>
+                            <option value="vegetarian">Vegetarian</option>
+                            <option value="vegan">Vegan</option>
+                            <option value="halal">Halal</option>
+                            <option value="gluten-free">Gluten-free</option>
+                            <option value="dairy-free">Dairy-free</option>
+                            <option value="nut-free">Nut allergies</option>
+                        </select>
+                        <br><small>Hold Ctrl (Windows) or Cmd (Mac) to select multiple options</small>
+                    </p>
+                    
+                    <p>
+                        <label for="spiceLevel"><strong>Preferred Spice Level</strong></label><br>
+                        <select id="spiceLevel" name="spiceLevel">
+                            <option value="mild">Mild - Light seasoning</option>
+                            <option value="medium" selected>Medium - Moderate spicing</option>
+                            <option value="hot">Hot - Traditional Kenyan spice level</option>
+                            <option value="extra-hot">Extra Hot - Very spicy dishes</option>
+                        </select>
+                    </p>
+                </fieldset>
+                
+                <!-- Notification Preferences -->
+                <fieldset>
+                    <legend><strong>Communication & Notification Preferences</strong></legend>
+                    
+                    <fieldset>
+                        <legend><strong>Preferred Contact Method *</strong></legend>
+                        <p>
+                            <input type="radio" id="email-only" name="communication" value="email" required>
+                            <label for="email-only">Email notifications only</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="sms-only" name="communication" value="sms" required>
+                            <label for="sms-only">SMS text messages only</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="both-comm" name="communication" value="both" required>
+                            <label for="both-comm">Both email and SMS</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="app-only" name="communication" value="app" required>
+                            <label for="app-only">Mobile app notifications only</label>
+                        </p>
+                    </fieldset>
+                    
+                    <p>
+                        <label for="notificationTime"><strong>Best Time for Recipe Notifications</strong></label><br>
+                        <input type="time" id="notificationTime" name="notificationTime" value="09:00">
+                        <br><small>We'll send daily recipe suggestions around this time</small>
+                    </p>
+                </fieldset>
+                
+                <!-- Terms and Agreement Section -->
+                <fieldset>
+                    <legend><strong>Terms of Service & Marketing Preferences</strong></legend>
+                    
+                    <p>
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms"><strong>I agree to the Terms of Service and Privacy Policy *</strong></label>
+                        <br><small>Required to create your account and access our services</small>
+                    </p>
+                    
+                    <p>
+                        <input type="checkbox" id="newsletter" name="newsletter" checked>
+                        <label for="newsletter">Subscribe to weekly recipe newsletters and cooking tips</label>
+                        <br><small>Get the best recipes and cooking advice delivered to your inbox</small>
+                    </p>
+                    
+                    <p>
+                        <input type="checkbox" id="events" name="events">
+                        <label for="events">Notify me about cooking workshops and food festivals in Kenya</label>
+                        <br><small>Stay updated on culinary events, chef demonstrations, and food festivals</small>
+                    </p>
+                    
+                    <p>
+                        <input type="checkbox" id="partners" name="partners">
+                        <label for="partners">Receive offers from our partner restaurants and food suppliers</label>
+                        <br><small>Get exclusive discounts on ingredients, kitchen equipment, and dining experiences</small>
+                    </p>
+                </fieldset>
+                
+                <hr>
+                
+                <p>
+                    <button type="submit"><strong>🍽️ Join Kenyan Flavors Community</strong></button>
+                    <button type="reset">Clear Form</button>
+                </p>
+                
+        </section>
+    </main>
+    
+    <hr>
+    
+    <footer>
+        <address>
+            <strong>Kenyan Flavors Recipe Platform</strong><br>
+            Email: <a href="miriammoraa03@gmail.com">info@kenyanflavors.co.ke</a><br>
+           
+        
+        <p><small>&copy; 2025 Kenyan Flavors Recipes. All rights reserved.</small></p>
+        
+    
+    <script>
+        // Password confirmation validation
+        document.getElementById('confirmPassword').addEventListener('input', function() {
+            const password = document.getElementById('password').value;
+            const confirmPassword = this.value;
+            
+            if (confirmPassword !== password) {
+                this.setCustomValidity('Passwords do not match');
+            } else {
+                this.setCustomValidity('');
+            }
+        });
+        
+        // Budget range display
+        document.getElementById('budget').addEventListener('input', function() {
+            const budgetValue = document.getElementById('budgetValue');
+            budgetValue.textContent = 'KES ' + parseInt(this.value).toLocaleString();
+        });
+        
+        // Form submission handler
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (this.checkValidity()) {
+                alert('Karibu! Welcome to Kenyan Flavors! Your chef account has been created successfully!\n\nYou will receive a confirmation email shortly with your login details and access to our recipe collection.\n\n(This is a demo - no actual account was created)');
+            } else {
+                alert('Please fill in all required fields correctly before submitting your registration.');
+            }
+        });
+        
+        // Real-time validation feedback
+        const inputs = document.querySelectorAll('input[required], select[required]');
+        inputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                if (this.checkValidity()) {
+                    this.style.borderColor = '#4caf50';
+                    this.style.backgroundColor = '#f0fff0';
+                } else {
+                    this.style.borderColor = '#f44336';
+                    this.style.backgroundColor = '#fff0f0';
+                }
+            });
+        });
+        
+        // Initialize budget display
+        document.getElementById('budgetValue').textContent = 'KES 5,000';
+    </script>
+</body>
+</html>
